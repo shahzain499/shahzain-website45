@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shah Zain Profile</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 100px;
+      background-color: #f9f9f9;
+    }
+
+    .fade-in {
+      opacity: 0;
+      animation: fadeIn 2s ease-in forwards;
+    }
+
+    @keyframes fadeIn {
+      to {
+        opacity: 1;
+      }
+    }
+
+    h1, p {
+      margin: 0.5em 0;
+    }
+
+    .whatsapp {
+      margin-top: 20px;
+    }
+
+    .whatsapp img {
+      width: 40px;
+      height: 40px;
+      vertical-align: middle;
+    }
+
+    .whatsapp a {
+      text-decoration: none;
+      color: #25D366;
+      font-size: 18px;
+      margin-left: 10px;
+      transition: color 0.3s;
+    }
+
+    .whatsapp a:hover {
+      color: #128C7E;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="fade-in">
+    <h1>Name: Shah Zain</h1>
+    <p>I am a student.</p>
+
+    <div class="whatsapp">
+      <a href="https://wa.me/923001234567" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" />
+        Chat with me on WhatsApp
+      </a>
+    </div>
+  </div>
+
+</body>
+</html>
